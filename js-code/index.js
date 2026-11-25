@@ -1,0 +1,82 @@
+let myBestFood = "Rice & Beans";
+
+console.log(myBestFood);
+console.log(myBestFood);
+console.log(myBestFood);
+console.log(myBestFood);
+console.log(myBestFood);
+console.log(myBestFood);
+console.log(myBestFood);
+console.log(myBestFood);
+
+myBestFood = "beans";
+
+console.log(myBestFood);
+console.log(myBestFood);
+
+const myName = "Abdulkabir Musa"; // String
+const studentId = 30062077; // Number
+// true or false
+
+const hasStudentId = true;
+
+// undefined
+let bucket;
+
+console.log(bucket); // undefined
+
+bucket = "Garri";
+
+console.log(bucket); // Garri
+
+// Null
+let user = null;
+
+"10" == 10; // true
+"10" === 10; // false
+
+// Arithemetic Operators
+const addition = 100 + 20;
+const subtraction = 100 - 20;
+const division = 100 / 20;
+const multiplication = 100 * 20;
+const remainder = 100 % 20;
+const expo = 4 ** 2;
+
+20 - 4 + 5; // 21
+20 - (4 + 5); // 11
+
+// Comparison Operators
+10 === 10; // true
+"10" === 10; // false
+
+10 !== 10; // false
+"10" !== 10; // true
+
+10 == 10; // true
+"10" == 10; // true
+
+10 != 10; // false
+"10" != 10; // false
+
+100 > 10; // true
+200 < 201; // true
+200 >= 200; // true
+1000 <= 1100; //true
+
+// Logical Operators
+!true; // false
+!false; // true
+
+// Truthy/Falsy Values
+Boolean(""); // false
+Boolean("G"); // true
+
+10 && 18; // 18
+16 && 0; // 16
+10 || 18; // 10
+0 || 16; // 16
+
+null ?? 30; // 30
+undefined ?? "Abdulkabir"; // Abdulkabir
+"" ?? 10; // ""
