@@ -80,3 +80,17 @@ Boolean("G"); // true
 null ?? 30; // 30
 undefined ?? "Abdulkabir"; // Abdulkabir
 "" ?? 10; // ""
+
+let breakfast;
+
+breakfast = "Pap and Moimoi";
+
+console.log("================== CONTROL FLOW ===================");
+// Control Flow
+const isAStudent = true;
+
+if (isAStudent) {
+  console.log("I'm a student 🧑‍🎓");
+} else {
+  console.log("I'm not a student 👵");
+}
