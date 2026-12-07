@@ -1,0 +1,269 @@
+/* ===========================
+   RESET & BASE
+   =========================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #1d1d1d;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===========================
+   NAVBAR
+   =========================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  height: 60px;
+}
+
+.navbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Logo */
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.navbar__brand {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #1d1d1d;
+}
+
+/* Nav links */
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.navbar__link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1d1d1d;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.navbar__link:hover {
+  background-color: #f5f5f5;
+}
+
+.navbar__chevron {
+  opacity: 0.6;
+  margin-top: 1px;
+}
+
+/* Right actions */
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.navbar__attack {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #f6821f;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.navbar__attack:hover {
+  background-color: #fff4ec;
+}
+
+.navbar__login {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1d1d1d;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.navbar__login:hover {
+  background-color: #f5f5f5;
+}
+
+.navbar__cta {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1d1d1d;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
+}
+
+.navbar__cta:hover {
+  background-color: #f5f5f5;
+  border-color: #bbb;
+}
+
+.navbar__search {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  color: #1d1d1d;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.navbar__search:hover {
+  background-color: #f5f5f5;
+}
+
+/* ===========================
+   HERO
+   =========================== */
+.hero {
+  position: relative;
+  background-color: #f6821f;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Dot grid overlay */
+.hero__dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.18) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  width: 100%;
+  padding: 80px 24px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+
+/* Event banner pill */
+.hero__banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px 8px 20px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #fff;
+  transition: background-color 0.15s;
+}
+
+.hero__banner:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.hero__banner-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
+}
+
+/* Headline */
+.hero__heading {
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+
+/* Subheading */
+.hero__sub {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+@media (max-width: 768px) {
+  .navbar__nav {
+    display: none;
+  }
+
+  .navbar__attack,
+  .navbar__cta {
+    display: none;
+  }
+
+  .hero__heading {
+    font-size: 28px;
+  }
+
+  .hero__banner {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+}

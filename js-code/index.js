@@ -94,3 +94,17 @@ if (isAStudent) {
 } else {
   console.log("I'm not a student 👵");
 }
+
+const hasdriverlicense = false;
+
+if (hasdriverlicense) {
+  console.log("i have driver license");
+} else {
+  console.log("i dont have driver license");
+}
+
+/////////     LOOPS ///////
+
+for (let x = 0; x <= 20; x = x + 1) {
+  console.log("LOOPING:", x);
+}
