@@ -108,3 +108,38 @@ if (hasdriverlicense) {
 for (let x = 0; x <= 20; x = x + 1) {
   console.log("LOOPING:", x);
 }
+
+const studentScore = 35;
+
+// if (studentScore >= 90) {
+//   console.log("Grade A");
+// } else if (studentScore >= 80) {
+//   console.log("Grade B");
+// } else if (studentScore >= 70) {
+//   console.log("Grade C");
+// } else if (studentScore >= 60) {
+//   console.log("Grade D");
+// } else if (studentScore >= 50) {
+//   console.log("Grade E");
+// } else {
+//   console.log("Grade F");
+// }
+
+// Switch
+console.log("===================== SWITCH =====================");
+switch (true) {
+  case studentScore >= 90:
+    console.log("Grade A");
+    break;
+
+  case studentScore >= 80:
+    console.log("Grade B");
+    break;
+
+  default:
+    console.log("Grade F");
+}
+
+for (let x = 0; x <= 20; x = x + 1) {
+  console.log("LOOPING: ", x);
+}
