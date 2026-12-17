@@ -143,3 +143,10 @@ switch (true) {
 for (let x = 0; x <= 20; x = x + 1) {
   console.log("LOOPING: ", x);
 }
+
+const sexTypeMale = true;
+if (sexTypeMale) {
+  console.log("i am a male");
+} else {
+  console.log("i am a female");
+}
