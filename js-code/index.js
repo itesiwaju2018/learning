@@ -140,6 +140,7 @@ switch (true) {
     console.log("Grade F");
 }
 
+// For Loop
 for (let x = 0; x <= 20; x = x + 1) {
   console.log("LOOPING: ", x);
 }
@@ -150,3 +151,40 @@ if (sexTypeMale) {
 } else {
   console.log("i am a female");
 }
+console.log("===================== WHILE LOOP =====================");
+let M = 0;
+while (M < 10) {
+  M = M + 1;
+  console.log(M);
+}
+
+console.log("===================== DO...WHILE LOOP =====================");
+let N = 0;
+do {
+  N = N + 1;
+  console.log(N);
+} while (N < 10);
+
+console.log("===================== ASSESSMENT =====================");
+const sex = "Male"; // Female
+
+if (sex === "Male") {
+  console.log("I am a male");
+} else {
+  console.log("I am a female");
+}
+
+let x = 0;
+
+do {
+  x++; // x = x+1
+} while (x < 3);
+
+console.log(x); // 2
+
+console.log("===================== FUNCTIONS =====================");
+function greet() {
+  console.log("Hello Musa");
+}
+
+greet();
