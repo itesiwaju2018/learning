@@ -188,3 +188,43 @@ function greet() {
 }
 
 greet();
+
+// const greet = function () {
+//   console.log("Hello Jamiu");
+// }; // Function Expression
+
+// const greet = () => {
+//   console.log("Hi Mujeeb");
+// }; // Arrow Function
+
+function add(a, b) {
+  const total = a + b;
+  console.log(total);
+}
+add(10, 4);
+
+console.log("===================== PLAYGROUND =====================");
+const language = "";
+
+if (language === "Javascript") {
+  document.querySelector("h2").textContent = "Javascript";
+  document.querySelector("p").textContent =
+    "Javascripting is a scripting language";
+} else if (language === "Css") {
+  document.querySelector("h2").textContent = "Css";
+  document.querySelector("p").textContent = "Css is a static styling language";
+} else {
+  document.querySelector("h2").textContent = "";
+  document.querySelector("p").textContent = "";
+}
+
+const country = "Nigeria";
+const population = 250_000_000;
+const isIsland = false;
+const officialLanguage = "English";
+
+if (officialLanguage === "English" && population < 50_000_000 && !isIsland) {
+  console.log(`You should live in ${country} :)`);
+} else {
+  console.log(`${country} does not meet your criteria :(`);
+}
